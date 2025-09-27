@@ -469,13 +469,14 @@ graph TD
     V --> X
     W --> X
     
-    style J fill:#ffcdd2
-    style K fill:#ffcdd2
-    style L fill:#ffcdd2
-    style X fill:#c8e6c9
-    style U fill:#e8f5e8
-    style V fill:#e8f5e8  
-    style W fill:#e8f5e8
+    style J fill:#fb4934,stroke:#282828,stroke-width:2px,color:#000000   
+    style K fill:#fb4934,stroke:#282828,stroke-width:2px,color:#000000
+    style L fill:#fb4934,stroke:#282828,stroke-width:2px,color:#000000
+    style X fill:#b8bb26,stroke:#282828,stroke-width:2px,color:#000000   
+    style U fill:#b8bb26,stroke:#282828,stroke-width:2px,color:#000000
+    style V fill:#b8bb26,stroke:#282828,stroke-width:2px,color:#000000
+    style W fill:#b8bb26,stroke:#282828,stroke-width:2px,color:#000000
+
 ```
 -----
 
@@ -542,15 +543,17 @@ flowchart TD
     
     V --> A
     
-    style A fill:#e8f5e8
-    style S fill:#fff8e1
-    style U fill:#c8e6c9
-    style V fill:#ffcdd2
-    style G fill:#e1f5fe
-    style J fill:#e1f5fe  
-    style M fill:#e1f5fe
-    style N fill:#e1f5fe
-    style R fill:#e1f5fe
+
+    style A fill:#b8bb26,stroke:#282828,stroke-width:2px,color:#000000  
+    style S fill:#fabd2f,stroke:#282828,stroke-width:2px,color:#000000   
+    style U fill:#b8bb26,stroke:#282828,stroke-width:2px,color:#000000   
+    style V fill:#fb4934,stroke:#282828,stroke-width:2px,color:#000000   
+    style G fill:#83a598,stroke:#282828,stroke-width:2px,color:#000000   
+    style J fill:#83a598,stroke:#282828,stroke-width:2px,color:#000000
+    style M fill:#83a598,stroke:#282828,stroke-width:2px,color:#000000
+    style N fill:#83a598,stroke:#282828,stroke-width:2px,color:#000000
+    style R fill:#83a598,stroke:#282828,stroke-width:2px,color:#000000
+
 ```
 
 ---
@@ -597,13 +600,14 @@ graph LR
     H --> K
     F --> L
     
-    style F fill:#c8e6c9
-    style G fill:#fff3e0
-    style H fill:#e3f2fd
-    style I fill:#f3e5f5
-    style J fill:#f3e5f5
-    style K fill:#f3e5f5
-    style L fill:#f3e5f5
+    style F fill:#b8bb26,stroke:#282828,stroke-width:2px,color:#000000  
+    style G fill:#fabd2f,stroke:#282828,stroke-width:2px,color:#000000   
+    style H fill:#83a598,stroke:#282828,stroke-width:2px,color:#000000   
+    style I fill:#d3869b,stroke:#282828,stroke-width:2px,color:#000000   
+    style J fill:#d3869b,stroke:#282828,stroke-width:2px,color:#000000
+    style K fill:#d3869b,stroke:#282828,stroke-width:2px,color:#000000
+    style L fill:#d3869b,stroke:#282828,stroke-width:2px,color:#000000
+
 ```
 
 --- 
@@ -665,10 +669,12 @@ graph TD
     EE --> D
     FF --> F
     
-    style A fill:#e1f5fe
-    style AA fill:#c8e6c9
-    style BB fill:#ffcdd2
-    style Y fill:#fff3e0
+
+    style A fill:#83a598,stroke:#282828,stroke-width:2px,color:#000000
+    style AA fill:#b8bb26,stroke:#282828,stroke-width:2px,color:#000000
+    style BB fill:#fb4934,stroke:#282828,stroke-width:2px,color:#000000
+    style Y fill:#fabd2f,stroke:#282828,stroke-width:2px,color:#000000
+
 ```
 
 -----
@@ -1189,14 +1195,15 @@ graph TD
         DDD -->|After Optimization| FFF[✅ CAC < ARRPU ÷ 3<br/>$150 < $150<br/>Healthy Growth]
     end
     
-    style B fill:#e3f2fd
-    style C fill:#e3f2fd
-    style H fill:#f3e5f5
-    style J fill:#fff3e0
-    style BB fill:#c8e6c9
-    style DD fill:#ffcdd2
-    style EEE fill:#ffcdd2
-    style FFF fill:#c8e6c9
+    style B fill:#83a598,stroke:#282828,stroke-width:2px,color:#000000
+    style C fill:#83a598,stroke:#282828,stroke-width:2px,color:#000000
+    style H fill:#d3869b,stroke:#282828,stroke-width:2px,color:#000000
+    style J fill:#fabd2f,stroke:#282828,stroke-width:2px,color:#000000
+    style BB fill:#b8bb26,stroke:#282828,stroke-width:2px,color:#000000
+    style DD fill:#fb4934,stroke:#282828,stroke-width:2px,color:#000000
+    style EEE fill:#fb4934,stroke:#282828,stroke-width:2px,color:#000000
+    style FFF fill:#b8bb26,stroke:#282828,stroke-width:2px,color:#000000
+
 ```
 
 ### Payment Platform - Engineering Metrics Impact
@@ -1325,15 +1332,18 @@ flowchart TD
         FF1 --> GG[ROI: 264% First Year]
     end
     
-    style I1 fill:#ffcdd2
-    style I2 fill:#ffcdd2
-    style CC fill:#c8e6c9
-    style DD fill:#e8f5e8
-    style GG fill:#c8e6c9
-    style V fill:#e3f2fd
-    style W fill:#e3f2fd
-    style X fill:#e3f2fd
-    style Y fill:#e3f2fd
+    style I1 fill:#fb4934,stroke:#282828,stroke-width:2px,color:#000000
+    style I2 fill:#fb4934,stroke:#282828,stroke-width:2px,color:#000000
+    style CC fill:#b8bb26,stroke:#282828,stroke-width:2px,color:#000000
+    style DD fill:#bdae67,stroke:#282828,stroke-width:2px,color:#000000
+    style GG fill:#b8bb26,stroke:#282828,stroke-width:2px,color:#000000
+    style V fill:#83a598,stroke:#282828,stroke-width:2px,color:#000000
+    style W fill:#83a598,stroke:#282828,stroke-width:2px,color:#000000
+    style X fill:#83a598,stroke:#282828,stroke-width:2px,color:#000000
+    style Y fill:#83a598,stroke:#282828,stroke-width:2px,color:#000000
+
+
+
 ```
 -----
 
@@ -1890,16 +1900,16 @@ graph TB
     G2 --> I1
     H2 --> I1
     
-    %% Styling
-    style C1 fill:#c8e6c9
-    style F1 fill:#c8e6c9
-    style I1 fill:#c8e6c9
-    style L1 fill:#e8f5e8
-    style M4 fill:#c8e6c9
-    style N3 fill:#c8e6c9
-    style R fill:#ffcdd2
-    style S fill:#c8e6c9
-    style T3 fill:#c8e6c9
-    style U3 fill:#c8e6c9
-    style X3 fill:#e8f5e8
+    style C1 fill:#b8bb26,stroke:#282828,stroke-width:2px,color:#000000
+    style F1 fill:#83a598,stroke:#282828,stroke-width:2px,color:#000000
+    style I1 fill:#b8bb26,stroke:#282828,stroke-width:2px,color:#000000
+    style L1 fill:#458588,stroke:#282828,stroke-width:2px,color:#000000
+    style M4 fill:#b8bb26,stroke:#282828,stroke-width:2px,color:#000000
+    style N3 fill:#b8bb26,stroke:#282828,stroke-width:2px,color:#000000
+    style R fill:#fb4934,stroke:#282828,stroke-width:2px,color:#000000
+    style S fill:#b8bb26,stroke:#282828,stroke-width:2px,color:#000000
+    style T3 fill:#b8bb26,stroke:#282828,stroke-width:2px,color:#000000
+    style U3 fill:#b8bb26,stroke:#282828,stroke-width:2px,color:#000000
+    style X3 fill:#b8bb26,stroke:#282828,stroke-width:2px,color:#000000
+
 ```
